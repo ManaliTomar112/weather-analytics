@@ -7,7 +7,7 @@ import { firstValueFrom } from 'rxjs';
 
 @Injectable()
 export class WeatherService {
-  private apiKey = 'YOUR_API_KEY';
+  private apiKey = '42dad538794abc79036bf51ceabd1f20';
 
   constructor(
     private httpService: HttpService,
